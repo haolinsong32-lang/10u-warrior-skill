@@ -1,0 +1,28 @@
+{
+  "column": "10U战神实盘",
+  "start_date": "2026-12-29",
+  "start_capital_usdt": 9.28,
+  "rules": [
+    "本金 10 USDT 封顶，不追加、不补仓、不摊平，亏完为止",
+    "每次只持 1 笔仓位，平掉才开下一笔",
+    "开仓前写清止损/止盈/最晚离场时间，到点自动执行",
+    "按最高点回撤移动止盈，不设死板上限",
+    "每笔公开：合约/方向/张数/开仓价/现价/盈亏/余额"
+  ],
+  "episodes": [
+    {
+      "id": 1,
+      "date": "2026-12-29",
+      "status": "holding",
+      "instrument": "ETH_USDT-20270108-1600-C",
+      "direction": "long_call",
+      "size": 20,
+      "entry_price": 46.4,
+      "cost_usdt": 9.28,
+      "mark_now": 35.07,
+      "value_usdt": 7.01,
+      "unrealized_pnl": -2.27,
+      "rules": "ETH<=1515 全平止损；ETH>=1600 平一半；余仓自最高点回撤 3% 移动止盈；mark>=95 再平一半；2027-01-06 08:00 UTC 前全平"
+    }
+  ]
+}

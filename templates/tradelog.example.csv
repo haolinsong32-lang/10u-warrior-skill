@@ -1,0 +1,2 @@
+date,contract,side,size,entry,exit,pnl_usdt,reason,emotion(1-5)
+2026-12-29,ETH_USDT-20270108-1600-C,long_call,20,46.4,,,开仓：ETH 1557 日线在MA20上方,3

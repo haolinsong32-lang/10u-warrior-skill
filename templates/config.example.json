@@ -1,0 +1,12 @@
+{
+  "contract": "ETH_USDT-20270108-1600-C",
+  "underlying": "ETH_USDT",
+  "dry_run": true,
+  "interval_sec": 20,
+  "stop_eth": 1515,
+  "tp1_eth": 1600,
+  "tp1_fraction": 0.5,
+  "trail_pct": 0.03,
+  "mark_tp": 95,
+  "last_exit_utc": "2027-01-06 08:00:00"
+}
